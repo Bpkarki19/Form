@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sub-container">
+        <div class="image-container">
+          <img src="./bg.jpg" alt="img" class="image" />
+          <img src="./logo.svg" alt="logo" class="logo" />
+        </div>
+        <div class="form">
+          <div class="content">
+            <h1>Get iinto it today</h1>
+            <p>There is no charge or obligation upon registration.</p>
+          </div>
+          <div class="social-image">
+            <button class="button-with-image" style="background-color: #255a9b">
+              <img
+                src="./facebook.svg"
+                alt="Facebook "
+                class="image"
+                height="30px"
+                width="50px"
+              />
+              <span>Register with Facebook</span>
+            </button>
+            <button class="button-with-image" style="background-color: #0076b6">
+              <img
+                src="./linkedin.svg"
+                alt="Facebook "
+                class="image"
+                height="30px"
+                width="50px"
+              />
+              <span>Register with Linkedin</span>
+            </button>
+          </div>
+
+          <div class="seperator">OR</div>
+          <div class="input-container">
+            <label for="email"></label>
+            <input
+              type="email"
+              id="inputField"
+              placeholder="Email"
+              value="gus.goodwin@gmail.com"
+              style="border-left-color: rgb(20, 117, 243)"
+            />
+
+            <label for="Phone"></label>
+            <input type="number" id="inputField" placeholder="number" />
+          </div>
+
+          <div>
+            <h1 style="color: gray">What type of investor are you?</h1>
+            <p>Selet the type of investor you are below.</p>
+            <div class="radio-buttons">
+              <input type="radio" id="option1" name="investor-type" checked />
+              <label for="option1">Individualⓘ</label>
+              <input type="radio" id="option1" name="investor-type" />
+              <label for="option1">Businessⓘ</label>
+              <input type="radio" id="option1" name="investor-type" />
+              <label for="option1">IRAⓘ</label>
+              <input type="radio" id="option1" name="investor-type" />
+              <label for="option1">Trustⓘ</label>
+            </div>
+            <p class="description">
+              I am a natural person investing on my own behaf as a sole owner,
+              joint tenant, ot tenant in common.
+            </p>
+            <div class="checkbox">
+              <input type="checkbox" id="terms" />
+              <label for="terms"
+                >I agree to the terms and receiving notification from iintooo
+                <a style="color: #3698fb">View full terms</a></label
+              >
+            </div>
+            <button style="background-color: #3698fb">Create Account</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+# Set the default behavior, in case people don't have core.autocrlf set.
+# Git will handle line endings for files it thinks are text.
+* text=auto
+
+#
+# Enforce LF line endings for all common text-based files.
+# This ensures consistency across all platforms.
+#
+*.txt       text eol=lf
+*.md        text eol=lf
+*.html      text eol=lf
+*.css       text eol=lf
+*.js        text eol=lf
+*.json      text eol=lf
+*.xml       text eol=lf
+*.svg       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.sh        text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+
+
+#
+# Mark specific file types as binary.
+# This tells Git to never touch their line endings, preventing corruption.
+#
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.eot       binary
+*.ttf       binary
+*.woff      binary
+*.woff2     binary
+*.otf       binary
+*.pdf       binary
+*.zip       binary

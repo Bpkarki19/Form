@@ -1,0 +1,162 @@
+@font-face {
+  font-family: "barlow";
+  src: url("./barlow.woff2") format("woff2");
+  font-weight: 100;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "barlow", sans-serif;
+    
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    background-color:#EFF6FF;
+    height: 100vh;
+    overflow: hidden;
+
+}
+.sub-container{
+    display: flex;
+    flex-direction: row;
+   
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
+}
+.image-container{
+    position: relative;
+    overflow: hidden;
+}
+
+.logo{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+
+.form{
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    background-color: white;
+    gap: 30px;
+    justify-content: center;
+}
+
+.social-image{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.button-with-image{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+   
+
+}
+
+button{
+    height: 50px;
+    color: white;
+    font-size: 16px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input{
+    height: 40px;
+    border: 1px solid #ccc;
+    width: auto;
+    padding: 0 10px;
+
+}
+.description{
+    padding: 10px;
+    background-color: white;
+    box-shadow: darkgrey 0px 0px 10px;
+    width: 250px;
+}
+
+.seperator{
+
+    display: flex;
+    align-items: center; 
+    text-align: center; 
+    color: #888;
+    font-size: 14px;
+    margin: 20px 0; 
+
+}
+
+.seperator::before,
+.seperator::after {
+  content: ''; 
+  flex-grow: 1; 
+  height: 1px; 
+  background-color: #ddd; 
+  margin: 0 10px; 
+}
+
+.checkbox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+   
+
+}
+
+input[type=email]::placeholder, input[type=number]::placeholder{
+    position: absolute;
+    left: 0px;
+    top: 0;
+    font-size: 10px;
+    vertical-align: 0;
+    padding: 5px;
+
+
+}
+
+.input-container{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+
+
+}
+
+.radio-buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.form-container{
+    display: flex;
+    justify-content: center;
+}
