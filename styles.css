@@ -1,10 +1,12 @@
 @font-face {
   font-family: "barlow";
-  src: url("./barlow.woff2") format("woff2");
-  font-weight: 100;
+  src: url(./barlow/Barlow-Thin.otf);
+  
+  
 }
 
 body{
+    display: flex;
     margin: 0;
     padding: 0;
     font-family: "barlow", sans-serif;
@@ -22,6 +24,7 @@ body{
     background-color:#EFF6FF;
     height: 100vh;
     overflow: hidden;
+    
 
 }
 .sub-container{
@@ -46,7 +49,7 @@ body{
 }
 
 
-.form{
+.form-wrapper{
     display: flex;
     flex-direction: column;
     padding: 50px;
@@ -96,7 +99,7 @@ input{
 .description{
     padding: 10px;
     background-color: white;
-    box-shadow: darkgrey 0px 0px 10px;
+    box-shadow: rgb(242, 240, 240) 0px 0px 10px;
     width: 250px;
 }
 
@@ -119,28 +122,26 @@ input{
   background-color: #ddd; 
   margin: 0 10px; 
 }
-
 .checkbox{
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 10px;
-   
+    overflow: hidden;
 
 }
-
-input[type=email]::placeholder, input[type=number]::placeholder{
-    position: absolute;
-    left: 0px;
-    top: 0;
-    font-size: 10px;
-    vertical-align: 0;
-    padding: 5px;
-
-
+.checkbox-lebel{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
 }
 
-.input-container{
+
+
+
+
+
+.email-phone-container{
     display: flex;
     flex-direction: row;
     gap: 15px;
@@ -159,4 +160,39 @@ input[type=email]::placeholder, input[type=number]::placeholder{
 .form-container{
     display: flex;
     justify-content: center;
+}
+.brighter-text{
+    color: #2A4A5C;
+    font-size: 24px;
+}
+
+.light-text{
+    color: #7B8A92;
+    font-size: 14px;
+}
+.deem-color-text{
+    color: #AFAFAF;
+}
+
+.create-ac-btn{
+    height: 50px;
+    background-color: #3698fb;
+    font-size: 16px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 150px;
+}
+.input-container {
+  position: relative;
+  margin: 25px 0;
+}
+.input-container label{
+    position: absolute;
+    top: 0px;
+    left: 10px;
+    padding: auto;
+    margin-bottom: 5px;
+    font-size: smaller;
 }
